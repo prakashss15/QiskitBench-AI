@@ -1,0 +1,706 @@
+[
+  {
+    "id": "x",
+    "title": "Pauli X",
+    "category": "Gates",
+    "difficulty": "Easy",
+    "qubits": 1,
+    "description": "Apply X to an arbitrary qubit.",
+    "expected": "Exchange the amplitudes of |0> and |1>.",
+    "signature": "build_circuit()",
+    "parameters": [],
+    "classical_bits": 0,
+    "concept": "Gates",
+    "kind": "unitary",
+    "tolerance": 1e-7,
+    "measurement_outcomes": null,
+    "reference": "references/x.py",
+    "test_cases": "test_cases.json#x",
+    "public_tests": [
+      "Circuit width and return type",
+      "Exchange the amplitudes of |0> and |1>."
+    ]
+  },
+  {
+    "id": "hadamard",
+    "title": "Hadamard superposition",
+    "category": "Gates",
+    "difficulty": "Easy",
+    "qubits": 1,
+    "description": "Apply H to an arbitrary qubit.",
+    "expected": "Map |0> to |+> and |1> to |->.",
+    "signature": "build_circuit()",
+    "parameters": [],
+    "classical_bits": 0,
+    "concept": "Gates",
+    "kind": "unitary",
+    "tolerance": 1e-7,
+    "measurement_outcomes": null,
+    "reference": "references/hadamard.py",
+    "test_cases": "test_cases.json#hadamard",
+    "public_tests": [
+      "Circuit width and return type",
+      "Map |0> to |+> and |1> to |->."
+    ]
+  },
+  {
+    "id": "z",
+    "title": "Pauli Z",
+    "category": "Gates",
+    "difficulty": "Easy",
+    "qubits": 1,
+    "description": "Implement the Pauli Z transformation.",
+    "expected": "Invert the phase of the |1> amplitude.",
+    "signature": "build_circuit()",
+    "parameters": [],
+    "classical_bits": 0,
+    "concept": "Gates",
+    "kind": "unitary",
+    "tolerance": 1e-7,
+    "measurement_outcomes": null,
+    "reference": "references/z.py",
+    "test_cases": "test_cases.json#z",
+    "public_tests": [
+      "Circuit width and return type",
+      "Invert the phase of the |1> amplitude."
+    ]
+  },
+  {
+    "id": "measurement",
+    "title": "Computational measurement",
+    "category": "Measurement",
+    "difficulty": "Easy",
+    "qubits": 1,
+    "description": "Prepare integer bit (0 or 1) then measure q0 into c0.",
+    "expected": "Produce the input bit with probability one.",
+    "signature": "build_circuit(bit)",
+    "parameters": [
+      "bit"
+    ],
+    "classical_bits": 1,
+    "concept": "Measurement",
+    "kind": "counts",
+    "tolerance": 1e-7,
+    "measurement_outcomes": "Input bit with probability one",
+    "reference": "references/measurement.py",
+    "test_cases": "test_cases.json#measurement",
+    "public_tests": [
+      "Circuit width and return type",
+      "Produce the input bit with probability one."
+    ]
+  },
+  {
+    "id": "bell",
+    "title": "Bell state preparation",
+    "category": "Entanglement",
+    "difficulty": "Easy",
+    "qubits": 2,
+    "description": "Prepare the coherent Bell state Phi+ from |00>.",
+    "expected": "Equal, positive amplitudes at 00 and 11.",
+    "signature": "build_circuit()",
+    "parameters": [],
+    "classical_bits": 0,
+    "concept": "Entanglement",
+    "kind": "state",
+    "tolerance": 1e-7,
+    "measurement_outcomes": null,
+    "reference": "references/bell.py",
+    "test_cases": "test_cases.json#bell",
+    "public_tests": [
+      "Circuit width and return type",
+      "Equal, positive amplitudes at 00 and 11."
+    ]
+  },
+  {
+    "id": "phase",
+    "title": "Quantum phase gate",
+    "category": "Gates",
+    "difficulty": "Easy",
+    "qubits": 1,
+    "description": "Implement P(angle) for a real angle in radians.",
+    "expected": "Multiply the |1> amplitude by exp(i angle).",
+    "signature": "build_circuit(angle)",
+    "parameters": [
+      "angle"
+    ],
+    "classical_bits": 0,
+    "concept": "Gates",
+    "kind": "unitary",
+    "tolerance": 1e-7,
+    "measurement_outcomes": null,
+    "reference": "references/phase.py",
+    "test_cases": "test_cases.json#phase",
+    "public_tests": [
+      "Circuit width and return type",
+      "Multiply the |1> amplitude by exp(i angle)."
+    ]
+  },
+  {
+    "id": "rx",
+    "title": "RX rotation",
+    "category": "Gates",
+    "difficulty": "Easy",
+    "qubits": 1,
+    "description": "Rotate about the X axis by angle radians.",
+    "expected": "Implement exp(-i angle X/2).",
+    "signature": "build_circuit(angle)",
+    "parameters": [
+      "angle"
+    ],
+    "classical_bits": 0,
+    "concept": "Gates",
+    "kind": "unitary",
+    "tolerance": 1e-7,
+    "measurement_outcomes": null,
+    "reference": "references/rx.py",
+    "test_cases": "test_cases.json#rx",
+    "public_tests": [
+      "Circuit width and return type",
+      "Implement exp(-i angle X/2)."
+    ]
+  },
+  {
+    "id": "ry",
+    "title": "RY rotation",
+    "category": "Gates",
+    "difficulty": "Easy",
+    "qubits": 1,
+    "description": "Rotate about the Y axis by angle radians.",
+    "expected": "Implement exp(-i angle Y/2).",
+    "signature": "build_circuit(angle)",
+    "parameters": [
+      "angle"
+    ],
+    "classical_bits": 0,
+    "concept": "Gates",
+    "kind": "unitary",
+    "tolerance": 1e-7,
+    "measurement_outcomes": null,
+    "reference": "references/ry.py",
+    "test_cases": "test_cases.json#ry",
+    "public_tests": [
+      "Circuit width and return type",
+      "Implement exp(-i angle Y/2)."
+    ]
+  },
+  {
+    "id": "rz",
+    "title": "RZ rotation",
+    "category": "Gates",
+    "difficulty": "Easy",
+    "qubits": 1,
+    "description": "Rotate about the Z axis by angle radians.",
+    "expected": "Implement exp(-i angle Z/2).",
+    "signature": "build_circuit(angle)",
+    "parameters": [
+      "angle"
+    ],
+    "classical_bits": 0,
+    "concept": "Gates",
+    "kind": "unitary",
+    "tolerance": 1e-7,
+    "measurement_outcomes": null,
+    "reference": "references/rz.py",
+    "test_cases": "test_cases.json#rz",
+    "public_tests": [
+      "Circuit width and return type",
+      "Implement exp(-i angle Z/2)."
+    ]
+  },
+  {
+    "id": "cx",
+    "title": "Controlled bit flip",
+    "category": "Gates",
+    "difficulty": "Easy",
+    "qubits": 2,
+    "description": "Use q0 as control and q1 as target.",
+    "expected": "Flip q1 exactly when q0 is one.",
+    "signature": "build_circuit()",
+    "parameters": [],
+    "classical_bits": 0,
+    "concept": "Gates",
+    "kind": "unitary",
+    "tolerance": 1e-7,
+    "measurement_outcomes": null,
+    "reference": "references/cx.py",
+    "test_cases": "test_cases.json#cx",
+    "public_tests": [
+      "Circuit width and return type",
+      "Flip q1 exactly when q0 is one."
+    ]
+  },
+  {
+    "id": "ghz3",
+    "title": "3-qubit GHZ state",
+    "category": "Entanglement",
+    "difficulty": "Medium",
+    "qubits": 3,
+    "description": "Prepare a 3-qubit GHZ+ state from zero.",
+    "expected": "Equal coherent amplitudes for all zeros and all ones.",
+    "signature": "build_circuit()",
+    "parameters": [],
+    "classical_bits": 0,
+    "concept": "Entanglement",
+    "kind": "state",
+    "tolerance": 1e-7,
+    "measurement_outcomes": null,
+    "reference": "references/ghz3.py",
+    "test_cases": "test_cases.json#ghz3",
+    "public_tests": [
+      "Circuit width and return type",
+      "Equal coherent amplitudes for all zeros and all ones."
+    ]
+  },
+  {
+    "id": "ghz4",
+    "title": "4-qubit GHZ state",
+    "category": "Entanglement",
+    "difficulty": "Medium",
+    "qubits": 4,
+    "description": "Prepare a 4-qubit GHZ+ state from zero.",
+    "expected": "Equal coherent amplitudes for all zeros and all ones.",
+    "signature": "build_circuit()",
+    "parameters": [],
+    "classical_bits": 0,
+    "concept": "Entanglement",
+    "kind": "state",
+    "tolerance": 1e-7,
+    "measurement_outcomes": null,
+    "reference": "references/ghz4.py",
+    "test_cases": "test_cases.json#ghz4",
+    "public_tests": [
+      "Circuit width and return type",
+      "Equal coherent amplitudes for all zeros and all ones."
+    ]
+  },
+  {
+    "id": "teleport",
+    "title": "Quantum teleportation",
+    "category": "Communication",
+    "difficulty": "Medium",
+    "qubits": 3,
+    "description": "Prepare cos(theta/2)|0> + exp(i phi)sin(theta/2)|1> on q0. Teleport it to q2 using a Bell pair on q1,q2, two classical bits c0,c1 and measurement-conditioned corrections. Leave the receiver unmeasured.",
+    "expected": "Receiver q2 preserves the input state in each Bell measurement branch.",
+    "signature": "build_circuit(theta, phi)",
+    "parameters": [
+      "theta",
+      "phi"
+    ],
+    "classical_bits": 2,
+    "concept": "Communication",
+    "kind": "receiver",
+    "tolerance": 1e-7,
+    "measurement_outcomes": null,
+    "reference": "references/teleport.py",
+    "test_cases": "test_cases.json#teleport",
+    "public_tests": [
+      "Circuit width and return type",
+      "Receiver q2 preserves the input state in each Bell measurement branch."
+    ]
+  },
+  {
+    "id": "dense",
+    "title": "Superdense coding",
+    "category": "Communication",
+    "difficulty": "Medium",
+    "qubits": 2,
+    "description": "Create a Bell pair. Encode two-bit integer message on q0, then decode the pair so q1q0 spells the message.",
+    "expected": "The decoded basis index equals message (0 through 3).",
+    "signature": "build_circuit(message)",
+    "parameters": [
+      "message"
+    ],
+    "classical_bits": 0,
+    "concept": "Communication",
+    "kind": "state",
+    "tolerance": 1e-7,
+    "measurement_outcomes": null,
+    "reference": "references/dense.py",
+    "test_cases": "test_cases.json#dense",
+    "public_tests": [
+      "Circuit width and return type",
+      "The decoded basis index equals message (0 through 3)."
+    ]
+  },
+  {
+    "id": "deutsch",
+    "title": "Deutsch algorithm",
+    "category": "Oracle algorithms",
+    "difficulty": "Medium",
+    "qubits": 2,
+    "description": "Use Deutsch's algorithm for f(x)=(mask AND x) XOR offset with one-bit inputs. Return the circuit before measurement, with data on q0 and phase-kickback ancilla on q1.",
+    "expected": "q0 encodes constant (0) or balanced (1) and q1 ends in |->.",
+    "signature": "build_circuit(mask, offset)",
+    "parameters": [
+      "mask",
+      "offset"
+    ],
+    "classical_bits": 0,
+    "concept": "Oracle algorithms",
+    "kind": "state",
+    "tolerance": 1e-7,
+    "measurement_outcomes": null,
+    "reference": "references/deutsch.py",
+    "test_cases": "test_cases.json#deutsch",
+    "public_tests": [
+      "Circuit width and return type",
+      "q0 encodes constant (0) or balanced (1) and q1 ends in |->."
+    ]
+  },
+  {
+    "id": "constant",
+    "title": "Deutsch–Jozsa constant oracle",
+    "category": "Oracle algorithms",
+    "difficulty": "Medium",
+    "qubits": 3,
+    "description": "Run two-input Deutsch–Jozsa on the constant bit offset.",
+    "expected": "Use q0,q1 for data and finish with q2 in |->. Data basis index equals 0.",
+    "signature": "build_circuit(offset)",
+    "parameters": [
+      "offset"
+    ],
+    "classical_bits": 0,
+    "concept": "Oracle algorithms",
+    "kind": "state",
+    "tolerance": 1e-7,
+    "measurement_outcomes": null,
+    "reference": "references/constant.py",
+    "test_cases": "test_cases.json#constant",
+    "public_tests": [
+      "Circuit width and return type",
+      "Use q0,q1 for data and finish with q2 in |->. Data basis index equals 0."
+    ]
+  },
+  {
+    "id": "balanced",
+    "title": "Deutsch–Jozsa balanced oracle",
+    "category": "Oracle algorithms",
+    "difficulty": "Medium",
+    "qubits": 3,
+    "description": "Run Deutsch–Jozsa for a nonzero parity mask. Bit j controls data qubit j.",
+    "expected": "Use q0,q1 for data and finish with q2 in |->. Data basis index equals mask.",
+    "signature": "build_circuit(mask)",
+    "parameters": [
+      "mask"
+    ],
+    "classical_bits": 0,
+    "concept": "Oracle algorithms",
+    "kind": "state",
+    "tolerance": 1e-7,
+    "measurement_outcomes": null,
+    "reference": "references/balanced.py",
+    "test_cases": "test_cases.json#balanced",
+    "public_tests": [
+      "Circuit width and return type",
+      "Use q0,q1 for data and finish with q2 in |->. Data basis index equals mask."
+    ]
+  },
+  {
+    "id": "bv",
+    "title": "Bernstein–Vazirani",
+    "category": "Oracle algorithms",
+    "difficulty": "Medium",
+    "qubits": 3,
+    "description": "Run Bernstein–Vazirani for a two-bit integer secret. Bit j controls data qubit j.",
+    "expected": "Use q0,q1 for data and finish with q2 in |->. Data basis index equals secret.",
+    "signature": "build_circuit(secret)",
+    "parameters": [
+      "secret"
+    ],
+    "classical_bits": 0,
+    "concept": "Oracle algorithms",
+    "kind": "state",
+    "tolerance": 1e-7,
+    "measurement_outcomes": null,
+    "reference": "references/bv.py",
+    "test_cases": "test_cases.json#bv",
+    "public_tests": [
+      "Circuit width and return type",
+      "Use q0,q1 for data and finish with q2 in |->. Data basis index equals secret."
+    ]
+  },
+  {
+    "id": "grover2",
+    "title": "Two-qubit Grover search",
+    "category": "Search",
+    "difficulty": "Medium",
+    "qubits": 2,
+    "description": "Amplify the two-bit basis index marked using one Grover iteration.",
+    "expected": "Measure the marked integer with unit probability.",
+    "signature": "build_circuit(marked)",
+    "parameters": [
+      "marked"
+    ],
+    "classical_bits": 0,
+    "concept": "Search",
+    "kind": "grover",
+    "tolerance": 1e-7,
+    "measurement_outcomes": "Measure the marked integer with unit probability.",
+    "reference": "references/grover2.py",
+    "test_cases": "test_cases.json#grover2",
+    "public_tests": [
+      "Circuit width and return type",
+      "Measure the marked integer with unit probability."
+    ]
+  },
+  {
+    "id": "swap",
+    "title": "SWAP transformation",
+    "category": "Gates",
+    "difficulty": "Medium",
+    "qubits": 2,
+    "description": "Exchange the states of q0 and q1 for every input.",
+    "expected": "Implement SWAP up to global phase.",
+    "signature": "build_circuit()",
+    "parameters": [],
+    "classical_bits": 0,
+    "concept": "Gates",
+    "kind": "unitary",
+    "tolerance": 1e-7,
+    "measurement_outcomes": null,
+    "reference": "references/swap.py",
+    "test_cases": "test_cases.json#swap",
+    "public_tests": [
+      "Circuit width and return type",
+      "Implement SWAP up to global phase."
+    ]
+  },
+  {
+    "id": "qft",
+    "title": "Three-qubit Fourier transform",
+    "category": "Fourier methods",
+    "difficulty": "Hard",
+    "qubits": 3,
+    "description": "Implement the positive-exponent discrete Fourier transform on 3 qubits. Include final bit-order correction. Index x uses q2q1q0.",
+    "expected": "Matrix element (y,x) = exp(+2π i x y / 8)/sqrt(8).",
+    "signature": "build_circuit()",
+    "parameters": [],
+    "classical_bits": 0,
+    "concept": "Fourier methods",
+    "kind": "unitary",
+    "tolerance": 1e-7,
+    "measurement_outcomes": null,
+    "reference": "references/qft.py",
+    "test_cases": "test_cases.json#qft",
+    "public_tests": [
+      "Circuit width and return type",
+      "Matrix element (y,x) = exp(+2π i x y / 8)/sqrt(8)."
+    ]
+  },
+  {
+    "id": "iqft",
+    "title": "Inverse quantum Fourier transform",
+    "category": "Fourier methods",
+    "difficulty": "Hard",
+    "qubits": 3,
+    "description": "Implement the negative-exponent discrete Fourier transform on 3 qubits. Include final bit-order correction. Index x uses q2q1q0.",
+    "expected": "Matrix element (y,x) = exp(-2π i x y / 8)/sqrt(8).",
+    "signature": "build_circuit()",
+    "parameters": [],
+    "classical_bits": 0,
+    "concept": "Fourier methods",
+    "kind": "unitary",
+    "tolerance": 1e-7,
+    "measurement_outcomes": null,
+    "reference": "references/iqft.py",
+    "test_cases": "test_cases.json#iqft",
+    "public_tests": [
+      "Circuit width and return type",
+      "Matrix element (y,x) = exp(-2π i x y / 8)/sqrt(8)."
+    ]
+  },
+  {
+    "id": "grover3",
+    "title": "Three-qubit Grover search",
+    "category": "Search",
+    "difficulty": "Hard",
+    "qubits": 3,
+    "description": "Amplify marked (integer 0 through 7) using two Grover iterations.",
+    "expected": "Probability of marked is 121/128; other probabilities are each 1/128.",
+    "signature": "build_circuit(marked)",
+    "parameters": [
+      "marked"
+    ],
+    "classical_bits": 0,
+    "concept": "Search",
+    "kind": "grover",
+    "tolerance": 1e-7,
+    "measurement_outcomes": "Probability of marked is 121/128; other probabilities are each 1/128.",
+    "reference": "references/grover3.py",
+    "test_cases": "test_cases.json#grover3",
+    "public_tests": [
+      "Circuit width and return type",
+      "Probability of marked is 121/128; other probabilities are each 1/128."
+    ]
+  },
+  {
+    "id": "qpe",
+    "title": "Quantum phase estimation",
+    "category": "Fourier methods",
+    "difficulty": "Hard",
+    "qubits": 3,
+    "description": "Estimate phase index/4 of P(2π index/4) on eigenstate |1> using q0,q1 and target q2.",
+    "expected": "Counting register q1q0 contains index. Target q2 remains one.",
+    "signature": "build_circuit(index)",
+    "parameters": [
+      "index"
+    ],
+    "classical_bits": 0,
+    "concept": "Fourier methods",
+    "kind": "state",
+    "tolerance": 1e-7,
+    "measurement_outcomes": null,
+    "reference": "references/qpe.py",
+    "test_cases": "test_cases.json#qpe",
+    "public_tests": [
+      "Circuit width and return type",
+      "Counting register q1q0 contains index. Target q2 remains one."
+    ]
+  },
+  {
+    "id": "bitflip",
+    "title": "Bit-flip error correction",
+    "category": "Error correction",
+    "difficulty": "Hard",
+    "qubits": 3,
+    "description": "Encode Ry(theta)|0> with the three-qubit repetition code in the Z basis. Apply one X error on physical qubit error (0, 1 or 2). Decode and correct the logical qubit q0.",
+    "expected": "The logical state is restored. Syndrome q2q1 is 11, 01, 10 for errors at q0, q1, q2 respectively.",
+    "signature": "build_circuit(theta, error)",
+    "parameters": [
+      "theta",
+      "error"
+    ],
+    "classical_bits": 0,
+    "concept": "Error correction",
+    "kind": "state",
+    "tolerance": 1e-7,
+    "measurement_outcomes": null,
+    "reference": "references/bitflip.py",
+    "test_cases": "test_cases.json#bitflip",
+    "public_tests": [
+      "Circuit width and return type",
+      "The logical state is restored. Syndrome q2q1 is 11, 01, 10 for errors at q0, q1, q2 respectively."
+    ]
+  },
+  {
+    "id": "phaseflip",
+    "title": "Phase-flip error correction",
+    "category": "Error correction",
+    "difficulty": "Hard",
+    "qubits": 3,
+    "description": "Encode Ry(theta)|0> with the three-qubit repetition code in the X basis. Apply one Z error on physical qubit error (0, 1 or 2). Decode and correct the logical qubit q0.",
+    "expected": "The logical state is restored. Syndrome q2q1 is 11, 01, 10 for errors at q0, q1, q2 respectively.",
+    "signature": "build_circuit(theta, error)",
+    "parameters": [
+      "theta",
+      "error"
+    ],
+    "classical_bits": 0,
+    "concept": "Error correction",
+    "kind": "state",
+    "tolerance": 1e-7,
+    "measurement_outcomes": null,
+    "reference": "references/phaseflip.py",
+    "test_cases": "test_cases.json#phaseflip",
+    "public_tests": [
+      "Circuit width and return type",
+      "The logical state is restored. Syndrome q2q1 is 11, 01, 10 for errors at q0, q1, q2 respectively."
+    ]
+  },
+  {
+    "id": "parametric",
+    "title": "Parameterized entangler",
+    "category": "Variational circuits",
+    "difficulty": "Hard",
+    "qubits": 2,
+    "description": "Apply Ry(theta) on q0 and Rx(phi) on q1 then entangle with q0 controlling X on q1.",
+    "expected": "Prepare CX (Rx(phi) ⊗ Ry(theta)) |00>.",
+    "signature": "build_circuit(theta, phi)",
+    "parameters": [
+      "theta",
+      "phi"
+    ],
+    "classical_bits": 0,
+    "concept": "Variational circuits",
+    "kind": "state",
+    "tolerance": 1e-7,
+    "measurement_outcomes": null,
+    "reference": "references/parametric.py",
+    "test_cases": "test_cases.json#parametric",
+    "public_tests": [
+      "Circuit width and return type",
+      "Prepare CX (Rx(phi) ⊗ Ry(theta)) |00>."
+    ]
+  },
+  {
+    "id": "simon",
+    "title": "Two-bit Simon period",
+    "category": "Oracle algorithms",
+    "difficulty": "Hard",
+    "qubits": 4,
+    "description": "Implement Simon's algorithm for nonzero two-bit integer secret. Use q1q0 as input and q3q2 as output. Define f(x)=min(x,x XOR secret), XOR f(x) into the output, then interfere input amplitudes.",
+    "expected": "Input outcomes y are uniform over bit strings with even parity of y AND secret. Output retains f(x).",
+    "signature": "build_circuit(secret)",
+    "parameters": [
+      "secret"
+    ],
+    "classical_bits": 0,
+    "concept": "Oracle algorithms",
+    "kind": "state",
+    "tolerance": 1e-7,
+    "measurement_outcomes": null,
+    "reference": "references/simon.py",
+    "test_cases": "test_cases.json#simon",
+    "public_tests": [
+      "Circuit width and return type",
+      "Input outcomes y are uniform over bit strings with even parity of y AND secret. Output retains f(x)."
+    ]
+  },
+  {
+    "id": "variational",
+    "title": "Variational state preparation",
+    "category": "Variational circuits",
+    "difficulty": "Hard",
+    "qubits": 2,
+    "description": "Prepare cos(alpha/2)|00> + exp(i beta)sin(alpha/2)|11> using two real angles.",
+    "expected": "The entangled amplitudes have the requested magnitude and relative phase.",
+    "signature": "build_circuit(alpha, beta)",
+    "parameters": [
+      "alpha",
+      "beta"
+    ],
+    "classical_bits": 0,
+    "concept": "Variational circuits",
+    "kind": "state",
+    "tolerance": 1e-7,
+    "measurement_outcomes": null,
+    "reference": "references/variational.py",
+    "test_cases": "test_cases.json#variational",
+    "public_tests": [
+      "Circuit width and return type",
+      "The entangled amplitudes have the requested magnitude and relative phase."
+    ]
+  },
+  {
+    "id": "mcx",
+    "title": "Multi-controlled operation",
+    "category": "Gates",
+    "difficulty": "Hard",
+    "qubits": 4,
+    "description": "Flip q3 iff q0,q1,q2 are all one.",
+    "expected": "Swap computational basis indices 7 and 15; preserve all other basis vectors.",
+    "signature": "build_circuit()",
+    "parameters": [],
+    "classical_bits": 0,
+    "concept": "Gates",
+    "kind": "unitary",
+    "tolerance": 1e-7,
+    "measurement_outcomes": null,
+    "reference": "references/mcx.py",
+    "test_cases": "test_cases.json#mcx",
+    "public_tests": [
+      "Circuit width and return type",
+      "Swap computational basis indices 7 and 15; preserve all other basis vectors."
+    ]
+  }
+]

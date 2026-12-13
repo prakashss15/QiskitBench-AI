@@ -1,0 +1,17 @@
+services:
+  worker:
+    profiles: ["worker"]
+    image: qiskitbench-worker:local
+    build:
+      context: ./backend
+      dockerfile: Dockerfile.worker
+    network_mode: none
+    read_only: true
+    user: "65532:65532"
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    mem_limit: 768m
+    cpus: 1
+    pids_limit: 64
+    tmpfs: ["/tmp:rw,nosuid,noexec,size=24m"]
+

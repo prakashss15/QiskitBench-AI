@@ -299,6 +299,3 @@ Set-Location backend
 - **Academic presentation** — demonstrate an actual Bell failure, inspect the repair diff, compare paired mode results, then show an export and identify limits of the 30-task suite. Use the [demonstration guide](docs/DEMONSTRATION_GUIDE.md), [presentation outline](docs/PRESENTATION_CONTENT.md), and [results worksheet](docs/RESULTS_TEMPLATE.md).
 
 See [development status](DEVELOPMENT_STATUS.md) for verified checks, remaining environmental checks and known limits.
-
-#   Q i s k i t B e n c h - A I  
- 

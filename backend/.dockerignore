@@ -1,0 +1,9 @@
+**
+!requirements.txt
+!quantum/
+!quantum/*.py
+!benchmarks/
+!benchmarks/*.json
+!benchmarks/references/
+!benchmarks/references/*.py
+

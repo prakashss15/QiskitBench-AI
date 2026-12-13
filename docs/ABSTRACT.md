@@ -1,0 +1,5 @@
+# Abstract
+
+A quantum circuit can compile and execute while preparing the wrong state. This makes execution-only scoring a weak measure of an LLM's ability to write Qiskit programs. QiskitBench AI investigates this problem with a local benchmark covering elementary gates, entanglement, communication, search, transforms and error correction. Each task specifies a circuit-building interface and an observable behavior. Candidate circuits are evaluated with structural checks and task-specific semantic tests. Qiskit Aer supplies reproducible simulator observations.
+
+The experiment compares initial generation, repair using runtime feedback and repair using structured public test feedback. Each comparison begins with the same generated program. An independent final evaluation measures whether corrections generalize beyond the feedback provided. The platform records the repair history, failure evidence, correctness, latency and circuit complexity. A deterministic offline provider makes the workflow accessible in a classroom. Quantitative conclusions about commercial or local language models require runs against those models with their configurations recorded.

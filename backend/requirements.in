@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+qiskit
+qiskit-aer
+numpy
+scipy
+pandas
+matplotlib
+pytest
+sqlalchemy
+pydantic>=2
+httpx
+python-dotenv
+

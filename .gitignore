@@ -1,0 +1,17 @@
+.venv/
+.bootstrap/
+.tooling/
+.python/
+.uv-cache/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+dist/
+.env
+*.db*
+backend/results/
+
+.pytest-tmp/
+frontend/test-results/
+backend/~/

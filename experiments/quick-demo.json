@@ -1,0 +1,1 @@
+{"models":[{"provider":"mock","model":"demo-v1"}],"task_ids":["bell"],"runs":1,"modes":["A","C"],"max_repairs":3,"strategy":"structured","shots":1024,"seed":42}
